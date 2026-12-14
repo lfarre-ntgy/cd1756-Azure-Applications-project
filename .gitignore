@@ -3,3 +3,9 @@
 
 # Ignore Python bytecode cache directories
 __pycache__/
+
+# Ignore pytest cache
+.pytest_cache/
+
+# Ignore local Flask session data
+flask_session/
