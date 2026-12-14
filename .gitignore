@@ -1,2 +1,5 @@
 # Ignore the Python virtual environment
 .venv/
+
+# Ignore Python bytecode cache directories
+__pycache__/
