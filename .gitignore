@@ -9,3 +9,6 @@ __pycache__/
 
 # Ignore local Flask session data
 flask_session/
+
+# Keep Azure submission screenshots local
+submission_evidence/
